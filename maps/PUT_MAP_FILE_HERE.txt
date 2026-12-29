@@ -1,0 +1,9 @@
+Place the downloaded Iran map here and rename it to:
+iran.mbtiles
+
+Expected project folder:
+IranOfflineGPS/maps/iran.mbtiles
+
+IMPORTANT:
+This folder is outside the Android app assets, so the 600+ MB map will NOT be bundled into the APK automatically.
+After installing the app, tap "انتخاب نقشه ایران" and select this file (or the same file copied to Downloads/IranOfflineGPS/iran.mbtiles). The app imports it into its private storage.
