@@ -121,7 +121,7 @@ class MainActivity : Activity(), LocationListener {
     private fun loadOfflineStyle() {
         try {
             tileServer?.stop()
-            tileServer = MbtilesServer(mapFile).also { it.start(SOCKET_READ_TIMEOUT, false) }
+tileServer = MbtilesServer(mapFile).also { it.start() }
             val style = JSONObject().apply {
                 put("version", 8)
                 put("name", "Iran Offline Shortbread")
