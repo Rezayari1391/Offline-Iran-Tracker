@@ -1,0 +1,7 @@
+Iran Offline GPS — prototype source project
+
+Map data is not included in this archive. Download the Iran Shortbread MBTiles package separately from Geofabrik.
+Map data attribution: © OpenStreetMap contributors (ODbL).
+Shortbread schema documentation: https://shortbread-tiles.org/
+MapLibre Native: https://maplibre.org/
+NanoHTTPD: https://github.com/NanoHttpd/nanohttpd
